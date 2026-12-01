@@ -1,0 +1,13 @@
+{
+  "id": "P077",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Since the first CSV is free to test, I'd drop in one export before Monday sprint planning to see what happens and never convert to a $49/month subscription. I don't keep recurring monthly tabs open for one-off CSV utilities, especially when I doubt a browser app can handle my actual data volume.",
+  "objection": "My exported Stripe and Postgres CSVs are messy and regularly hit 200k+ rows—will browser-local SQLite WASM actually clean and query that without choking or freezing my tab?",
+  "would_change_my_mind": "Seeing a live benchmark on a messy 250k-row Postgres CSV without browser lag, paired with pay-per-use credits instead of a recurring monthly fee.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

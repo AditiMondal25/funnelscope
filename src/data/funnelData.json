@@ -1,0 +1,273 @@
+{
+  "meta": {
+    "dataset": "Open E-Commerce Product Events (30-Day Window)",
+    "total_events": 17400,
+    "total_visitors": 10000,
+    "window_days": 30
+  },
+  "sql": "WITH step_counts AS (\n  SELECT\n    event_name AS step,\n    CASE event_name\n      WHEN 'visit' THEN 1\n      WHEN 'sign_up' THEN 2\n      WHEN 'activate' THEN 3\n      WHEN 'purchase' THEN 4\n    END AS step_order,\n    COUNT(DISTINCT user_id) AS users\n  FROM product_events\n  WHERE event_timestamp >= date('2026-12-01', '-30 days')\n  GROUP BY event_name\n),\nwith_prev AS (\n  SELECT\n    step,\n    step_order,\n    users,\n    FIRST_VALUE(users) OVER (ORDER BY step_order) AS total_visitors,\n    LAG(users) OVER (ORDER BY step_order) AS prev_step_users\n  FROM step_counts\n)\nSELECT\n  step,\n  step_order,\n  users,\n  ROUND(100.0 * users / total_visitors, 1) AS share_of_visitors_pct,\n  CASE\n    WHEN prev_step_users IS NULL THEN 100.0\n    ELSE ROUND(100.0 * users / prev_step_users, 1)\n  END AS step_conversion_pct,\n  CASE\n    WHEN prev_step_users IS NULL THEN 0.0\n    ELSE ROUND(100.0 * (prev_step_users - users) / prev_step_users, 1)\n  END AS step_dropoff_pct\nFROM with_prev\nORDER BY step_order;",
+  "steps": [
+    {
+      "step": "visit",
+      "step_order": 1,
+      "users": 10000,
+      "share_of_visitors_pct": 100.0,
+      "step_conversion_pct": 100.0,
+      "step_dropoff_pct": 0.0
+    },
+    {
+      "step": "sign_up",
+      "step_order": 2,
+      "users": 4600,
+      "share_of_visitors_pct": 46.0,
+      "step_conversion_pct": 46.0,
+      "step_dropoff_pct": 54.0
+    },
+    {
+      "step": "activate",
+      "step_order": 3,
+      "users": 1700,
+      "share_of_visitors_pct": 17.0,
+      "step_conversion_pct": 37.0,
+      "step_dropoff_pct": 63.0
+    },
+    {
+      "step": "purchase",
+      "step_order": 4,
+      "users": 1100,
+      "share_of_visitors_pct": 11.0,
+      "step_conversion_pct": 64.7,
+      "step_dropoff_pct": 35.3
+    }
+  ],
+  "dailyTrend": [
+    {
+      "day": "2026-11-02",
+      "sign_ups": 147,
+      "activations": 44,
+      "activation_rate_pct": 29.9
+    },
+    {
+      "day": "2026-11-03",
+      "sign_ups": 150,
+      "activations": 40,
+      "activation_rate_pct": 26.7
+    },
+    {
+      "day": "2026-11-04",
+      "sign_ups": 144,
+      "activations": 59,
+      "activation_rate_pct": 41.0
+    },
+    {
+      "day": "2026-11-05",
+      "sign_ups": 160,
+      "activations": 74,
+      "activation_rate_pct": 46.3
+    },
+    {
+      "day": "2026-11-06",
+      "sign_ups": 177,
+      "activations": 61,
+      "activation_rate_pct": 34.5
+    },
+    {
+      "day": "2026-11-07",
+      "sign_ups": 155,
+      "activations": 58,
+      "activation_rate_pct": 37.4
+    },
+    {
+      "day": "2026-11-08",
+      "sign_ups": 152,
+      "activations": 51,
+      "activation_rate_pct": 33.6
+    },
+    {
+      "day": "2026-11-09",
+      "sign_ups": 157,
+      "activations": 51,
+      "activation_rate_pct": 32.5
+    },
+    {
+      "day": "2026-11-10",
+      "sign_ups": 154,
+      "activations": 49,
+      "activation_rate_pct": 31.8
+    },
+    {
+      "day": "2026-11-11",
+      "sign_ups": 151,
+      "activations": 60,
+      "activation_rate_pct": 39.7
+    },
+    {
+      "day": "2026-11-12",
+      "sign_ups": 150,
+      "activations": 53,
+      "activation_rate_pct": 35.3
+    },
+    {
+      "day": "2026-11-13",
+      "sign_ups": 147,
+      "activations": 50,
+      "activation_rate_pct": 34.0
+    },
+    {
+      "day": "2026-11-14",
+      "sign_ups": 171,
+      "activations": 63,
+      "activation_rate_pct": 36.8
+    },
+    {
+      "day": "2026-11-15",
+      "sign_ups": 154,
+      "activations": 61,
+      "activation_rate_pct": 39.6
+    },
+    {
+      "day": "2026-11-16",
+      "sign_ups": 169,
+      "activations": 57,
+      "activation_rate_pct": 33.7
+    },
+    {
+      "day": "2026-11-17",
+      "sign_ups": 132,
+      "activations": 60,
+      "activation_rate_pct": 45.5
+    },
+    {
+      "day": "2026-11-18",
+      "sign_ups": 143,
+      "activations": 61,
+      "activation_rate_pct": 42.7
+    },
+    {
+      "day": "2026-11-19",
+      "sign_ups": 141,
+      "activations": 45,
+      "activation_rate_pct": 31.9
+    },
+    {
+      "day": "2026-11-20",
+      "sign_ups": 163,
+      "activations": 53,
+      "activation_rate_pct": 32.5
+    },
+    {
+      "day": "2026-11-21",
+      "sign_ups": 156,
+      "activations": 57,
+      "activation_rate_pct": 36.5
+    },
+    {
+      "day": "2026-11-22",
+      "sign_ups": 147,
+      "activations": 59,
+      "activation_rate_pct": 40.1
+    },
+    {
+      "day": "2026-11-23",
+      "sign_ups": 152,
+      "activations": 57,
+      "activation_rate_pct": 37.5
+    },
+    {
+      "day": "2026-11-24",
+      "sign_ups": 132,
+      "activations": 57,
+      "activation_rate_pct": 43.2
+    },
+    {
+      "day": "2026-11-25",
+      "sign_ups": 166,
+      "activations": 60,
+      "activation_rate_pct": 36.1
+    },
+    {
+      "day": "2026-11-26",
+      "sign_ups": 170,
+      "activations": 65,
+      "activation_rate_pct": 38.2
+    },
+    {
+      "day": "2026-11-27",
+      "sign_ups": 146,
+      "activations": 66,
+      "activation_rate_pct": 45.2
+    },
+    {
+      "day": "2026-11-28",
+      "sign_ups": 147,
+      "activations": 52,
+      "activation_rate_pct": 35.4
+    },
+    {
+      "day": "2026-11-29",
+      "sign_ups": 151,
+      "activations": 59,
+      "activation_rate_pct": 39.1
+    },
+    {
+      "day": "2026-11-30",
+      "sign_ups": 156,
+      "activations": 55,
+      "activation_rate_pct": 35.3
+    },
+    {
+      "day": "2026-12-01",
+      "sign_ups": 160,
+      "activations": 55,
+      "activation_rate_pct": 34.4
+    }
+  ],
+  "segments": {
+    "channel": [
+      {
+        "segment": "Organic Search",
+        "visit": 4183,
+        "sign_up": 1923,
+        "activate": 707,
+        "purchase": 464
+      },
+      {
+        "segment": "Paid Social",
+        "visit": 2810,
+        "sign_up": 1244,
+        "activate": 470,
+        "purchase": 310
+      },
+      {
+        "segment": "Direct",
+        "visit": 1822,
+        "sign_up": 876,
+        "activate": 333,
+        "purchase": 219
+      },
+      {
+        "segment": "Referral",
+        "visit": 1185,
+        "sign_up": 557,
+        "activate": 190,
+        "purchase": 107
+      }
+    ],
+    "device": [
+      {
+        "segment": "Desktop",
+        "visit": 6122,
+        "sign_up": 2862,
+        "activate": 1035,
+        "purchase": 671
+      },
+      {
+        "segment": "Mobile",
+        "visit": 3878,
+        "sign_up": 1738,
+        "activate": 665,
+        "purchase": 429
+      }
+    ]
+  }
+}

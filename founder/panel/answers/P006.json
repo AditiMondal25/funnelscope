@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "We already pay for PostHog and Mixpanel, so I'm not looking to add another monthly subscription to my stack or get procurement/finance approval for an extra CSV tool. Even though I pull Stripe and Postgres CSVs before Monday sprint planning, I'd rather just fix our tracking or query what we already have than maintain another tool.",
+  "objection": "We already pay for an incumbent analytics suite, and adding a $49/month single-purpose CSV tool feels redundant and like another subscription to justify.",
+  "would_change_my_mind": "If it had a one-time or pay-per-use option (or lived inside my existing workflow without a recurring monthly bill) and proved it could merge Stripe revenue data with Postgres events faster than my Monday morning spreadsheet.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already live inside PostHog, Amplitude, and Mixpanel for client work, and when someone hands me a raw CSV I can drop it straight into Claude or Google Sheets in two minutes. Even though I can expense tools under $100 without friction, I don't want another $49/mo subscription sitting on my card for something my existing stack already handles.",
+  "objection": "Why pay $49/mo for a CSV funnel tool when I already pay for proper product analytics suites and can run ad-hoc CSV diagnostics and A/B power math in Claude or Sheets for free?",
+  "would_change_my_mind": "A pay-per-audit option instead of a monthly subscription, or direct read-only connections to PostHog/Amplitude/Mixpanel so I don't have to export CSVs at all.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 49
+}

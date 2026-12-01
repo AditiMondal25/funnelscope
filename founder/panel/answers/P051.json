@@ -1,0 +1,13 @@
+{
+  "id": "P051",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "I already waste too much time waiting on data tickets or hacking together SQL before Monday sprint planning, so a tool that takes my Stripe or Postgres CSV and gives me a Notion-ready experiment brief in five minutes is worth $49 a month. Browser-local SQLite also means I don't have to worry about security rejecting a random SaaS upload.",
+  "objection": "I'm skeptical that the saved Stripe and Postgres presets will handle real-world messy exports or large event tables in browser WASM without choking or forcing me to reformat columns every Monday.",
+  "would_change_my_mind": "If my first free CSV test choked on a standard Postgres or Stripe export or made me clean schemas manually for 20 minutes, I wouldn't upgrade.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

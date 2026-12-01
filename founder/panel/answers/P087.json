@@ -1,0 +1,13 @@
+{
+  "id": "P087",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The 5-minute Postgres and Stripe CSV workflow fits my Monday sprint prep, and $49/month is easy to expense, but I cannot walk into sprint planning quoting PLG benchmarks and revenue recovery numbers if I have no idea where the math comes from. Without transparent methodology, I would at most test a free CSV out of curiosity and skip paying for Pro.",
+  "objection": "How do I know your PLG benchmarks and revenue projections are trustworthy? If I put a projected revenue recovery figure in front of leadership or engineering and someone asks how it was calculated or which SaaS stages are in that median, I look careless if the tool is a black box.",
+  "would_change_my_mind": "Show the exact dataset size, stage/ACV/B2B-vs-B2C breakdown behind the PLG benchmarks and expose the editable formulas and assumptions driving every revenue recovery projection.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

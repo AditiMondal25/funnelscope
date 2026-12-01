@@ -1,0 +1,13 @@
+{
+  "id": "P062",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I already pay for Claude and use Google Sheets to slice client funnel CSVs and draft Notion/Jira experiment briefs in minutes. Paying $49/month for a standalone CSV tool feels redundant when I still have to manually export the data myself.",
+  "objection": "Why pay $49/month on top of my existing AI and spreadsheet stack if I am still doing manual CSV exports and already know how to write SQL and size an A/B test?",
+  "would_change_my_mind": "Direct live connectors to clients' Mixpanel, GA4, or Stripe accounts instead of manual CSV uploads, or a lower price around $15-$19/month.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

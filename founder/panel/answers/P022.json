@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Waiting 3-5 days on a data team for every funnel cut slows down my client sprints, and $49/mo is an easy expense when I can test my first CSV free and keep client data local.",
+  "objection": "My exported CSVs from Stripe, GA4, and Mixpanel are messy and often 200k+ rows, and there is no proof here that browser-local SQLite WASM won't choke or crash my tab.",
+  "would_change_my_mind": "If the free test chokes on a 200k-row export or forces me to manually pre-clean dirty columns before it runs, I would pass on Pro.",
+  "price_too_cheap": 15,
+  "price_cheap": 45,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}

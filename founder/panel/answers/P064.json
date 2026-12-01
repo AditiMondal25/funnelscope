@@ -1,0 +1,13 @@
+{
+  "id": "P064",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "At $49/month it is an easy expense, skips the two-week wait on data engineering or writing raw SQL myself, and outputs Notion/Jira-ready experiment briefs with power calculations I can hand straight to devs.",
+  "objection": "Having to manually export and upload CSVs instead of syncing directly from Mixpanel or Postgres could get tedious, and I am skeptical whether the PLG benchmarks and revenue projections are actually grounded for my specific funnel.",
+  "would_change_my_mind": "If my first free CSV upload required heavy cleanup to map columns or spat out generic test ideas I would have to rewrite anyway, I would drop it before paying.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}

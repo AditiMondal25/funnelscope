@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I'd test the free first CSV for a quick client sprint audit, then drop it before the $49/month charge ever hits. Paying a monthly subscription for a manual CSV utility doesn't fit how I actually work across engagements.",
+  "objection": "I'll use this once for a sprint audit, then never open it again—so locking into a $49/month recurring fee feels like pure subscription waste when I can wait 3-5 days for the data team or run my own SQL.",
+  "would_change_my_mind": "Let me buy one-off audit credits or pay per project report instead of a monthly subscription.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

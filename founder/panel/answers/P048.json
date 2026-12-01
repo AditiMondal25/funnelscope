@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already pay for PostHog and Amplitude, so I'm not adding another $49/month subscription just to inspect CSVs before sprint planning. Even though I hate writing raw SQL for quick funnel checks, manually exporting Stripe or Postgres CSVs into a separate tool feels like extra friction on top of the stack we already have.",
+  "objection": "Why pay another recurring monthly bill when my existing analytics suite already holds our event history and can do funnels if I set them up once?",
+  "would_change_my_mind": "A direct read-only Postgres/Stripe sync or a cheap one-time/usage-based pass instead of another $49/month seat so it replaces my Monday CSV export without adding SaaS bloat.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 65
+}

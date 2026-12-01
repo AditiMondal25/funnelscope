@@ -1,0 +1,13 @@
+{
+  "id": "P090",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Waiting two weeks on a data ticket just to size a funnel drop-off kills sprint velocity, and $49/month is an instant corporate-card buy if it turns a raw export into a Notion or Jira experiment brief in five minutes. Running locally in the browser also lets me test it immediately without an infosec review.",
+  "objection": "My biggest doubt is whether my raw Stripe, Postgres, or Mixpanel CSVs will actually map cleanly without needing SQL cleanup first, and whether browser-local SQLite holds up on realistic event volumes.",
+  "would_change_my_mind": "If prepping the CSV still required a data-team ticket or Chrome choked on a normal-sized export, I would drop it immediately.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 99,
+  "price_too_expensive": 179
+}

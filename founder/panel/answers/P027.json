@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I would run my Stripe or Postgres CSV through the free first upload before Monday sprint planning so I don't have to write raw SQL, then I'd stop before the $49/month kicks in. Paying a recurring monthly SaaS bill for a client-side CSV utility feels like overkill when I only need a quick check.",
+  "objection": "A browser-based CSV funnel analyzer and A/B test brief generator feels like a lightweight one-off utility, not a $49/month recurring subscription I'll keep paying every single month.",
+  "would_change_my_mind": "Offer a flat one-time fee (like $49 once) or a low ~$15/month utility tier instead of a $49/month recurring subscription.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

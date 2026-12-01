@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already have an incumbent analytics tool in my stack, so I have no appetite to add another $49/month bill just to slice CSVs I pull before Monday sprint planning. It feels like something I would use once for a sprint audit and never open again.",
+  "objection": "I'll use this once for a sprint audit, then never open it again, so a monthly subscription makes no sense when I already use PostHog, Amplitude, or Mixpanel.",
+  "would_change_my_mind": "A one-time audit pass or pay-per-report option instead of a recurring monthly subscription.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 30,
+  "price_too_expensive": 49
+}

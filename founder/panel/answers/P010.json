@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "At $49/month I can easily expense this, and getting Notion/Jira-ready experiment briefs with power calculations from a client CSV without writing raw SQL saves me hours every week. The browser-local SQLite setup also means I don't have to worry about uploading client event data to a third-party server.",
+  "objection": "Messy client event schemas rarely map cleanly on the first try, and I'm skeptical that automated 'projected revenue recovery' numbers will hold up when a founder or engineering lead questions the math.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 15,
+  "price_cheap": 49,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P089",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I'd drop my CSV into the free test just to skip the 3-5 day wait on our data team once, then cancel before paying $49 a month. I don't keep recurring subscriptions around for a manual CSV utility I only reach for occasionally.",
+  "objection": "Once I export a CSV from our warehouse or analytics tool and check my current funnel leak, why am I still paying $49 every month for a local file uploader?",
+  "would_change_my_mind": "Let me pay per report or a one-time fee instead of a monthly subscription, or connect directly to Mixpanel/Postgres so it updates automatically without manual CSV exports.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

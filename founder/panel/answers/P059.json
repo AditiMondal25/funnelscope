@@ -1,0 +1,13 @@
+{
+  "id": "P059",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "We already pay for PostHog and Mixpanel, so I am not adding another $49/month subscription just to inspect the Stripe and Postgres CSVs I already pull before Monday sprint planning.",
+  "objection": "We already have an incumbent analytics bill on the card, and paying monthly for a standalone CSV tool feels like unnecessary tool sprawl.",
+  "would_change_my_mind": "If it joined Stripe billing and Postgres product events automatically to surface revenue leaks our PostHog setup misses, or offered a flat pay-per-audit option instead of another monthly bill.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 59
+}

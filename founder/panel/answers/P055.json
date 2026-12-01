@@ -1,0 +1,13 @@
+{
+  "id": "P055",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "We already pay for PostHog or Mixpanel, so exporting product-event CSVs just to pinpoint a funnel leak feels like extra manual work for data I can already inspect live. Even though $49/month easily clears my corporate card limit without procurement, I don't need another tool duplicating our core analytics setup.",
+  "objection": "Downloading raw event CSVs to re-upload into a browser app adds friction and goes stale immediately when we already have live analytics, and I doubt auto-generated A/B test briefs and revenue recovery projections from a CSV will have enough product context to trust.",
+  "would_change_my_mind": "If it connected directly to Mixpanel, PostHog, and Stripe with no CSV exports and showed a concrete example where the Notion/Jira experiment briefs and revenue math saved me hours every sprint.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 99,
+  "price_too_expensive": 150
+}

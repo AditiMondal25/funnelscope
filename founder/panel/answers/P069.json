@@ -1,0 +1,13 @@
+{
+  "id": "P069",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Even though it claims browser-local SQLite WASM, I'm not putting real FinTech or NDA-covered customer CSVs into a random vercel.app tool without security verification, and for quick funnel cuts I can already use Google Sheets or our approved AI tools without adding a $49/month subscription.",
+  "objection": "Saying 'your data never leaves your laptop' on a hosted Vercel app isn't enough for compliance or client NDAs—and $49/month still feels steep for something I could largely prompt out of Claude or build in Sheets while waiting on my data team.",
+  "would_change_my_mind": "An open-source or downloadable local desktop/CLI version I can audit offline (or formal security/SOC 2 proof) paired with a lower price around $19-$25/month.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

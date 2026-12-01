@@ -1,0 +1,13 @@
+{
+  "id": "P093",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The 5-minute local CSV workflow fits my Monday sprint prep and avoids data-team tickets, but the pitch gives zero backing for its PLG medians or revenue recovery math. I won't pay $49/month until I know the numbers are defensible enough to put in front of my team.",
+  "objection": "How do I know your PLG benchmarks and revenue projections are trustworthy when there's no methodology, sample size, or stage segmentation mentioned anywhere?",
+  "would_change_my_mind": "Show the exact dataset and stage/ACV segmentation behind the PLG benchmarks and let me inspect and edit the formula driving the revenue recovery estimates.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

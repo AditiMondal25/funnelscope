@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The pitch gives no sources or methodology for its PLG medians or projected revenue recovery, so I wouldn't bring unverified numbers into Monday sprint planning. Even with the browser-local SQLite WASM claim, I work under strict client and compliance NDAs and won't drop Stripe or Postgres customer CSVs into a random web app without verifiable security proof.",
+  "objection": "How do I know your PLG benchmarks and revenue projections are trustworthy, and how can I prove to security/compliance that my customer CSV really stays local?",
+  "would_change_my_mind": "Cited, vertical-specific benchmark methodology paired with an offline/open-source local build or verifiable zero-egress security audit that clears compliance.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

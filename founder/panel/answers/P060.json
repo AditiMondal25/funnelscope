@@ -1,0 +1,13 @@
+{
+  "id": "P060",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "The 5-minute CSV-to-A/B-test flow hits my exact pain point with slow data-team tickets, and $49/month easily clears my $100 corporate card limit, but I'd try the free CSV once for a sprint audit and never remember to open a manual CSV tool again. Paying monthly for something I have to manually feed exports into feels like buying another zombie SaaS subscription.",
+  "objection": "I'll use this once for a sprint audit, then never open it again because manually exporting and dropping CSVs won't stick in my weekly growth workflow.",
+  "would_change_my_mind": "Either offer a one-time audit pass instead of a monthly subscription, or add automatic weekly syncs from Mixpanel/Postgres/Stripe with Slack alerts when a funnel step drops.",
+  "price_too_cheap": 10,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 119
+}

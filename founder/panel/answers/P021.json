@@ -1,0 +1,13 @@
+{
+  "id": "P021",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Even with a browser-local WASM claim, I cannot justify dropping NDA-protected customer event CSVs into an unverified Vercel web app when we already pay for PostHog and Mixpanel. The Notion/Jira brief export sounds handy, but compliance risk plus tool overlap makes this an easy pass.",
+  "objection": "Saying 'your data never leaves your laptop' on a landing page isn't an audit or a BAA—any browser app can still ship a script update or make network calls, and we already have funnel tooling in Mixpanel/PostHog.",
+  "would_change_my_mind": "An open-source, downloadable offline desktop app or CLI we can verify has zero network calls and run locally under our compliance rules.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

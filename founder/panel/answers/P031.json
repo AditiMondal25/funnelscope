@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I'll drop one CSV into the free test to skip the 3-5 day wait on my data team for this sprint's audit, then leave before the $49 monthly charge hits. I don't audit raw CSVs every week, so a recurring subscription just turns into shelfware.",
+  "objection": "This feels like a one-off sprint utility dressed up as a $49/month SaaS—once I pull my three test ideas, I won't open it again until next quarter.",
+  "would_change_my_mind": "Offer a pay-per-audit pass or a $15-$20 one-time credit pack instead of a recurring monthly subscription, or hook directly into live Stripe and Mixpanel data so it replaces weekly dashboard checks.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

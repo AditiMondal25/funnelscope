@@ -1,0 +1,247 @@
+{
+ "business": "FunnelScope (browser-local SQLite WASM funnel audit and A/B experimentation workbench)",
+ "seed": 440962,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 9,
+ "passes": 91,
+ "buy_rate": 0.09,
+ "by_segment": [
+  [
+   "Fractional Growth Consultant / Analyst",
+   25,
+   0.2
+  ],
+  [
+   "Startup Founder / Head of Growth",
+   35,
+   0.05714285714285714
+  ],
+  [
+   "Growth Product Manager",
+   40,
+   0.05
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "ROI-driven buyer",
+   12,
+   0.4166666666666667
+  ],
+  [
+   "Speed-first operator",
+   25,
+   0.16
+  ],
+  [
+   "Spreadsheet + AI substitute user",
+   20,
+   0.0
+  ],
+  [
+   "Privacy-conscious / compliance-bound",
+   18,
+   0.0
+  ],
+  [
+   "Incumbent-locked",
+   15,
+   0.0
+  ],
+  [
+   "One-off tool skeptic",
+   10,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$138,000 to $164,000",
+   34,
+   0.14705882352941177
+  ],
+  [
+   "under $138,000",
+   32,
+   0.09375
+  ],
+  [
+   "$164,000 and up",
+   34,
+   0.029411764705882353
+  ]
+ ],
+ "why_not": [
+  [
+   "habit",
+   47,
+   [
+    "I already drop my Monday Stripe and Postgres exports into Claude or Google Sheets and use free sample-size calculators, so I don't see a reason to add another $49/month subscription.",
+    "I'd run this once for a sprint audit—if InfoSec even let me—and then never open it again, so I'm not paying $49/month for shelfware. The Notion/Jira brief export fits my workflow, but I'd test the free first CSV at most and bounce."
+   ],
+   [
+    "P001",
+    "P003"
+   ]
+  ],
+  [
+   "trust",
+   25,
+   [
+    "Even with the browser-local SQLite WASM claim, I can't drop customer Stripe or Postgres CSVs into an unvetted Vercel web app under our compliance rules, and we already pay for PostHog or Mixpanel.",
+    "The browser-local SQLite pitch is appealing for client NDAs, but I already query my own Stripe and Postgres CSVs before Monday planning and I cannot put unverified PLG benchmarks or black-box revenue projections in front of my clients."
+   ],
+   [
+    "P002",
+    "P004"
+   ]
+  ],
+  [
+   "need",
+   8,
+   [
+    "We already pay for PostHog or Mixpanel, so I can inspect funnel drop-offs directly without pulling and uploading CSVs. While the Notion/Jira experiment brief export sounds handy, a standalone CSV tool doesn't add enough over our existing analytics stack to justify $49/month.",
+    "We already pay for PostHog and Mixpanel, so paying another $49 a month to manually export CSVs and re-upload them feels like an extra step rather than a faster workflow. The Notion and Jira brief export is nice, but I can pull funnel numbers out of our existing stack in five minutes without another subscription."
+   ],
+   [
+    "P035",
+    "P043"
+   ]
+  ],
+  [
+   "quality",
+   6,
+   [
+    "The $49/month price is an easy expense if it actually saves me 3-5 days waiting on our data team, but running SQLite in the browser sounds fragile for real SaaS exports. My Mixpanel and Postgres CSVs are messy and 200k+ rows, and I don't want to spend time pre-cleaning data just to watch a browser tab freeze.",
+    "I'd gladly pay $49/month to skip a 3-to-5-day data-team ticket, but pitching browser-local SQLite with zero mention of row limits or messy-schema cleanup makes me think it'll stall on real production exports."
+   ],
+   [
+    "P014",
+    "P023"
+   ]
+  ],
+  [
+   "price",
+   5,
+   [
+    "I would run my Stripe or Postgres CSV through the free first upload before Monday sprint planning so I don't have to write raw SQL, then I'd stop before the $49/month kicks in. Paying a recurring monthly SaaS bill for a client-side CSV utility feels like overkill when I only need a quick check.",
+    "I might test the free first CSV out of curiosity, but I'm not paying $49 every month for a static CSV utility when I can already drop exports into Claude or Google Sheets. Funnel audits are periodic for me, so a recurring subscription feels unnecessary."
+   ],
+   [
+    "P027",
+    "P034"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "convenience",
+   9,
+   [
+    "At $49/month I can expense it on my corporate card without asking anyone, and running client CSVs locally in browser SQLite without waiting on their data team saves me hours during week-one growth audits.",
+    "At $49/month I can easily expense this, and getting Notion/Jira-ready experiment briefs with power calculations from a client CSV without writing raw SQL saves me hours every week. The browser-local SQLite setup also means I don't have to worry about uploading client event data to a third-party server."
+   ],
+   [
+    "P005",
+    "P010"
+   ]
+  ]
+ ],
+ "flip": [
+  "If it connected directly to Stripe and Postgres on a Monday morning schedule and dropped the finished brief into Slack automatically, or cost under $19/mo.",
+  "An open-source or downloadable local CLI/desktop app with zero network calls that our security team can audit, or a SOC 2 / enterprise security page.",
+  "A one-time pay-per-audit option (or verifiable offline/open-source binary for InfoSec sign-off) instead of a monthly subscription.",
+  "Published methodology and sample sizes behind the PLG benchmarks (segmented by ACV/vertical) plus a verifiable zero-network-call guarantee or open-source local runner.",
+  "If it had a one-time or pay-per-use option (or lived inside my existing workflow without a recurring monthly bill) and proved it could merge Stripe revenue data with Postgres events faster than my Monday morning spreadsheet.",
+  "Showing the exact sample sizes, industry/ACV segmentation, and editable formulas behind the PLG benchmarks and revenue recovery projections so I can audit and defend them to clients.",
+  "Pay-per-use pricing (like $15-$20 per audit) instead of a monthly subscription, or live connectors to Mixpanel and Postgres that automate weekly funnel monitoring.",
+  "An open-source or downloadable offline desktop/CLI version that infosec can audit, or a verified zero-network-call guarantee with compliance docs.",
+  "If it pulled live data directly from Mixpanel or Postgres on a schedule without manual CSV exports, or sat around $15-$19/month as a dead-simple dedicated shortcut.",
+  "An auditable open-source build or InfoSec-cleared offline desktop app proving zero network calls, with clear value over what PostHog and Mixpanel already compute.",
+  "Seeing it cleanly ingest a messy 250k+ row Stripe/Postgres CSV in seconds without choking the browser, at closer to $19–$25/month.",
+  "Show clear benchmarks and supported row/file-size limits proving it handles messy 200k+ row Mixpanel or Postgres CSVs in the browser without choking or manual pre-cleaning.",
+  "Watching it ingest one of my real, messy 200k+ row exports in under a minute without locking up the browser, paired with a pay-per-report option or a ~$19/month price so it doesn't feel like redundant overhead.",
+  "Direct read-only connectors to PostHog, Mixpanel, or Postgres so I can skip CSV exports completely, backed by credible PLG benchmarks segmented by SaaS ACV and GTM motion.",
+  "Cited, vertical-specific benchmark methodology paired with an offline/open-source local build or verifiable zero-egress security audit that clears compliance.",
+  "An open-source or downloadable desktop version (or verifiable zero-network proof with SOC 2 docs) benchmarked on messy 250k+ row CSVs.",
+  "A one-time audit pass or pay-per-report option instead of a recurring monthly subscription.",
+  "If it pulled directly from Stripe and Postgres so I didn't have to manually export CSVs every Monday, or was priced closer to $15–$20/month.",
+  "An open-source, downloadable offline desktop app or CLI we can verify has zero network calls and run locally under our compliance rules.",
+  "Upfront proof or benchmarks showing 200k+ messy rows parse and query cleanly in the browser in under 5 minutes without manual pre-cleaning.",
+  "Direct read-only sync with our PostHog or Mixpanel APIs so I don't have to export CSVs, paired with a team-sharable plan my manager would actually approve under our existing analytics budget, or a low one-time/pay-per-use price.",
+  "Automatic weekly syncs from Stripe or Mixpanel that surface new funnel drops and track whether shipped A/B tests actually recovered revenue, so it stays useful after the first audit.",
+  "If it connected directly to PostHog or Mixpanel via API instead of requiring manual CSV drops and generated genuinely better prioritized experiment specs than I can draft in 15 minutes.",
+  "Offer a flat one-time fee (like $49 once) or a low ~$15/month utility tier instead of a $49/month recurring subscription.",
+  "Let me buy one-off audit credits or pay per project report instead of a monthly subscription.",
+  "If it connected directly to our warehouse or Mixpanel without manual CSV exports and produced genuinely nuanced segment cohorts and revenue impact models that Claude can't replicate in two prompts, or if it were priced around $15/month.",
+  "A low one-time pay-per-audit option instead of a monthly subscription, or live automatic syncing with Mixpanel or Postgres so it replaces manual CSV exports in my weekly routine.",
+  "Offer a pay-per-audit pass or a $15-$20 one-time credit pack instead of a recurring monthly subscription, or hook directly into live Stripe and Mixpanel data so it replaces weekly dashboard checks.",
+  "Proof that it cleanly parses and normalizes a messy 250k+ row CSV in seconds without crashing the browser, plus a verifiable offline/zero-telemetry guarantee.",
+  "Seeing proof on a messy real-world Stripe and Postgres export that its SQLite presets and PLG benchmarks catch a real, non-obvious funnel leak that Claude and my Monday spreadsheet miss.",
+  "A pay-per-export or one-time pass (under $20) instead of a monthly subscription, or live automatic syncing with Mixpanel and Stripe so it replaces weekly manual reporting.",
+  "If it connected directly to PostHog or Mixpanel with no CSV exports and auto-generated sized Notion/Jira experiment briefs from live funnel data.",
+  "If my company banned uploading product CSVs to ChatGPT/Claude so browser-local analysis was required, or if it synced live with Mixpanel/Postgres without manual CSV exports at closer to $19/month.",
+  "Watch it ingest one of my actual messy 200k+ row exports in under a minute without crashing the tab or needing manual pre-cleaning, and output an A/B brief genuinely sharper than what I get from Claude.",
+  "Direct read-only connectors to Mixpanel, GA4, or Postgres so I don't need the data team to pull CSVs, at closer to $19/month or a pay-per-audit rate.",
+  "A pay-per-audit option instead of a monthly subscription, or direct read-only connections to PostHog/Amplitude/Mixpanel so I don't have to export CSVs at all.",
+  "Benchmarked proof on the landing page that it ingests 250k+ rows in under 10 seconds in-browser and auto-normalizes messy timestamps, nulls, and JSON-packed Stripe/Postgres columns without manual CSV prep.",
+  "If it connected directly to Postgres and Stripe to auto-generate my Monday sprint brief without manual CSV exports.",
+  "Offer a pay-per-audit pass or a $19/month tier—or show a dead-simple Monday diff view that compares this week's CSV against last week's so it actually becomes part of my weekly sprint-prep routine.",
+  "Direct one-click sync with PostHog, Mixpanel, or our Postgres database so I never have to export or upload a CSV.",
+  "Publish the sample sizes, vertical/stage breakdowns, and data sources behind the PLG benchmarks along with the exact formula for revenue recovery.",
+  "Verifiable zero-network-call proof—such as an open-source repo, an offline downloadable desktop app/CLI, or a clear privacy/security architecture page I can attach to a client NDA review.",
+  "Auto-syncing directly with Stripe, Mixpanel, or Postgres on a schedule instead of making me manually export and drop CSVs every time.",
+  "An open-source or downloadable offline desktop version with verifiable zero-network execution, or formal security/compliance documentation my team can approve.",
+  "A direct read-only Postgres/Stripe sync or a cheap one-time/usage-based pass instead of another $49/month seat so it replaces my Monday CSV export without adding SaaS bloat.",
+  "If testing my messiest real client export proved it handles ugly event schemas and outputs a client-ready Notion brief faster and more accurately than Claude—without sending client data to the cloud.",
+  "Published methodology, sample sizes, and verifiable SaaS case studies showing the PLG benchmarks and projected revenue recovery match real A/B test outcomes.",
+  "Proven benchmarks or a live test showing it cleanly normalizes and queries a messy 250k+ row export in the browser without freezing, saving me real billable time over Claude plus Sheets.",
+  "Clear benchmarks or proof that a messy 200k+ row Stripe or Postgres CSV parses, cleans, and queries in-browser in under a minute without crashing.",
+  "Live read-only integrations with Mixpanel, Stripe, or Postgres so I don't have to export CSVs at all, or clear proof that its PLG benchmarks and leak detection beat what I get from AI + Sheets.",
+  "If it connected directly to Mixpanel, PostHog, and Stripe with no CSV exports and showed a concrete example where the Notion/Jira experiment briefs and revenue math saved me hours every sprint.",
+  "Direct read-only sync to PostHog, Mixpanel, or Postgres so I can actually get a 5-minute funnel cut and sized A/B brief without exporting CSVs.",
+  "Benchmarks or a live demo showing a messy 200k+ row Postgres or Stripe CSV loading, auto-cleaning, and exporting a sized A/B brief in under 5 minutes without crashing the browser.",
+  "An open-source or downloadable offline desktop build with verifiable zero-network guarantee, paired with a documented benchmark handling messy 250k+ row Stripe and Postgres CSVs in under a minute.",
+  "If it joined Stripe billing and Postgres product events automatically to surface revenue leaks our PostHog setup misses, or offered a flat pay-per-audit option instead of another monthly bill.",
+  "Either offer a one-time audit pass instead of a monthly subscription, or add automatic weekly syncs from Mixpanel/Postgres/Stripe with Slack alerts when a funnel step drops.",
+  "Offer a pay-per-audit or one-time credit pack with no recurring monthly subscription, or integrate directly with our live warehouse so it replaces tickets every week instead of being a manual CSV drop.",
+  "Direct live connectors to clients' Mixpanel, GA4, or Stripe accounts instead of manual CSV uploads, or a lower price around $15-$19/month.",
+  "Showing the exact sample size, cohort breakdown, and transparent formula behind the PLG benchmarks and revenue recovery math—plus letting me inspect the SQL and verify it on my own CSV before paying.",
+  "Direct read-only connection to Mixpanel or Postgres so I don't need CSV exports at all, at a price closer to $20/month.",
+  "Offering a one-time audit pass instead of a monthly subscription, or proving on my free first CSV that the SQL and Notion/Jira brief save me hours across multiple client sprints.",
+  "Full transparency into the benchmark dataset—sample sizes, SaaS stage/ACV breakdowns, and the exact projection formulas—so I could verify and defend the numbers to a client.",
+  "Offer a pay-per-audit pass or a one-time license instead of a monthly subscription.",
+  "An open-source or downloadable local desktop/CLI version I can audit offline (or formal security/SOC 2 proof) paired with a lower price around $19-$25/month.",
+  "If it connected directly to my existing analytics stack or warehouse without manual CSV exports, or offered pay-per-use pricing instead of another monthly subscription.",
+  "If it were around $19-$25/mo, or if running my free client CSV proved the saved Stripe/Mixpanel presets and client-ready A/B briefs saved me at least an hour of cleanup compared to Claude.",
+  "A one-time pay-per-audit pass instead of a monthly subscription, or native Stripe/Postgres sync that replaces my Monday CSV export routine.",
+  "Offer a one-time audit pass instead of a monthly subscription, or connect directly to Mixpanel/Amplitude/PostHog so experiment briefs generate automatically without manual CSV exports.",
+  "Published methodology with cited dataset sources for the PLG benchmarks and fully transparent, editable formulas for the revenue projections.",
+  "Direct read-only connectors to PostHog, Amplitude, and Mixpanel with a pay-per-audit option instead of a recurring monthly subscription.",
+  "Either a pay-per-audit option around $15-$20 instead of a monthly subscription, or direct Postgres/Mixpanel syncing that replaces manual CSV exports every sprint.",
+  "Seeing a live benchmark on a messy 250k-row Postgres CSV without browser lag, paired with pay-per-use credits instead of a recurring monthly fee.",
+  "A one-time pass or pay-per-report option instead of a recurring monthly subscription.",
+  "An open-source or downloadable offline tool I can verify stays local for compliance, sold as a one-time audit pass rather than a $49/month subscription.",
+  "Verifiable, peer-segmented benchmark methodology (by ACV and motion) plus direct sync with PostHog or Amplitude instead of manual CSV uploads.",
+  "Showing transparent benchmark sources segmented by SaaS stage/ACV with auditable SQL/math for the revenue projections, plus live Postgres/Stripe sync instead of manual CSV exports.",
+  "Show transparent methodology and sources for the PLG benchmarks and revenue recovery math, plus verifiable proof (like open-source client code or a strict zero-network security attestation) that the CSV truly stays local.",
+  "Show the exact dataset size, stage/ACV segmentation behind the PLG benchmarks, and let me inspect the transparent formula and SQL behind every revenue projection before subscribing.",
+  "Show the exact methodology, cohort size, and stage/ACV filters behind the PLG benchmarks plus fully transparent, editable formulas for the revenue recovery projections.",
+  "Full transparency on the PLG benchmark sources and revenue projection methodology, plus a verifiable zero-network or open-source local build I can audit before loading customer CSVs.",
+  "Show the exact dataset size, stage/ACV/B2B-vs-B2C breakdown behind the PLG benchmarks and expose the editable formulas and assumptions driving every revenue recovery projection.",
+  "A $15–$20/month price point paired with verifiable zero-network proof (like an open-source repo, SOC 2, or an offline desktop binary) so I know customer data cannot leave my machine.",
+  "Let me pay per report or a one-time fee instead of a monthly subscription, or connect directly to Mixpanel/Postgres so it updates automatically without manual CSV exports.",
+  "Offer a pay-per-audit pass or quarterly pack instead of a monthly subscription, or multi-client weekly tracking so it stays part of my routine.",
+  "Watching it ingest a messy 200k+ row Mixpanel or Postgres CSV in the browser in under a minute without freezing and output a cleaner Notion/Jira brief than I get from Claude.",
+  "Show the exact dataset and stage/ACV segmentation behind the PLG benchmarks and let me inspect and edit the formula driving the revenue recovery estimates.",
+  "One-click read-only sync with Mixpanel, PostHog, or Postgres so I can get the prioritized funnel leaks and sized A/B test briefs in 5 minutes without exporting CSVs.",
+  "Published methodology and sample sizes behind the PLG benchmarks and revenue projections, backed by an auditable offline build or zero-network-egress verification I can clear with security.",
+  "Published methodology showing where the PLG benchmarks come from (segmented by ACV and B2B/B2C) and transparent, editable formulas for the revenue recovery and sample-size calculations.",
+  "Show me that it cleanly joins a Stripe billing CSV with a Postgres user-event export locally and surfaces a real revenue leak that PostHog missed on the free test CSV.",
+  "Direct one-click sync with PostHog, Mixpanel, and Stripe (no CSV exports) that automatically joins billing data to product events in 5 minutes."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 100
+}

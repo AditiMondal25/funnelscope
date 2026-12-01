@@ -1,0 +1,13 @@
+{
+  "id": "P070",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "We already pay for a full product analytics suite and I do not want another $49/mo subscription on my card just to analyze exported CSVs. Waiting 3-5 days on the data team is annoying, but for quick ad-hoc cuts I already drop CSVs into Claude, ChatGPT, or Google Sheets for free.",
+  "objection": "Why pay $49/mo for a standalone CSV tool when I already have PostHog/Amplitude/Mixpanel and can ask Claude/ChatGPT or use Google Sheets to slice an export in minutes?",
+  "would_change_my_mind": "If it connected directly to my existing analytics stack or warehouse without manual CSV exports, or offered pay-per-use pricing instead of another monthly subscription.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

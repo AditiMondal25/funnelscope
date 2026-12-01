@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already drop CSVs straight into Claude or ChatGPT, run numbers in Google Sheets with a free A/B calculator, and paste the brief into Notion or Jira myself. Paying $49 a month for a dedicated CSV tool feels redundant when my current setup takes ten minutes and costs me nothing extra.",
+  "objection": "I am paying $49 every month just to still manually export CSVs and look at SQL-flavored packs, when all I really want is a fast funnel answer without writing or managing SQL.",
+  "would_change_my_mind": "Auto-syncing directly with Stripe, Mixpanel, or Postgres on a schedule instead of making me manually export and drop CSVs every time.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 55
+}

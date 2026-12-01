@@ -1,0 +1,13 @@
+{
+  "id": "P099",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "At $49/mo I can expense it on my card without asking anyone, and getting a funnel breakdown plus Jira/Notion-ready test briefs in five minutes without writing SQL or uploading client data to a third-party server solves a weekly headache for me.",
+  "objection": "Real client CSV exports from GA4, Mixpanel, and Stripe rarely share clean user IDs or consistent event naming, so I doubt it handles messy schemas in under five minutes without manual cleanup first, and I'd want to know where those PLG benchmark medians actually come from before putting them in a client deck.",
+  "would_change_my_mind": "If my free first CSV test choked on a messy multi-source client export or took more than five minutes of manual column wrangling.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 129
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P073",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already have live funnels and cohorts running in Amplitude and Mixpanel, so exporting CSVs into a separate tool feels like extra friction I'll abandon after one sprint audit. The Notion and Jira brief export is handy, but not enough to add another recurring $49/month bill to our stack.",
+  "objection": "I'll use it once on the free CSV for a quick audit and then never open it again, so paying $49 every month makes no sense when my incumbent analytics suite is already wired up.",
+  "would_change_my_mind": "Offer a one-time audit pass instead of a monthly subscription, or connect directly to Mixpanel/Amplitude/PostHog so experiment briefs generate automatically without manual CSV exports.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

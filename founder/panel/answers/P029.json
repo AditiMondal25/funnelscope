@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already drop product CSVs into Claude or ChatGPT, double-check things in Google Sheets, and use free A/B sample-size calculators, so paying $49/month for a narrower wrapper doesn't make sense. I might try the free first CSV out of curiosity, but I wouldn't pull out a card for Pro.",
+  "objection": "Why pay $49/month when Claude and Google Sheets already give me funnel analysis, sample-size math, and a Notion-ready experiment brief without learning or expensing another single-purpose SaaS tool—plus I'm skeptical that generic PLG medians apply cleanly to my product's funnel?",
+  "would_change_my_mind": "If it connected directly to our warehouse or Mixpanel without manual CSV exports and produced genuinely nuanced segment cohorts and revenue impact models that Claude can't replicate in two prompts, or if it were priced around $15/month.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

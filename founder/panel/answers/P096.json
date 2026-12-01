@@ -1,0 +1,13 @@
+{
+  "id": "P096",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "$49/mo is an easy expense if it actually moves conversion, and Notion/Jira-ready briefs sound great, but the pitch gives me zero reason to trust the PLG benchmarks or revenue recovery projections. If I paste black-box revenue numbers into a Jira ticket and engineering or finance challenges the math, I look sloppy.",
+  "objection": "How do I know your PLG benchmarks and revenue projections are trustworthy when there is no mention of sample sizes, SaaS segment splits, or how the recovery math is calculated?",
+  "would_change_my_mind": "Published methodology showing where the PLG benchmarks come from (segmented by ACV and B2B/B2C) and transparent, editable formulas for the revenue recovery and sample-size calculations.",
+  "price_too_cheap": 15,
+  "price_cheap": 49,
+  "price_expensive": 149,
+  "price_too_expensive": 250
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already drop CSV exports into Claude or Google Sheets and pair them with free A/B sample-size calculators when I don't want to wait 3-5 days on the data team. Paying $49/month for another standalone CSV tool doesn't beat the workflow I already have.",
+  "objection": "Why pay $49/mo when I can drop a CSV into Claude/ChatGPT or Google Sheets, get the same drop-off analysis and brief in a few minutes, and use a free A/B calculator?",
+  "would_change_my_mind": "If my company banned uploading product CSVs to ChatGPT/Claude so browser-local analysis was required, or if it synced live with Mixpanel/Postgres without manual CSV exports at closer to $19/month.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

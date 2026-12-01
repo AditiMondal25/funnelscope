@@ -1,0 +1,13 @@
+{
+  "id": "P054",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Waiting 3-5 days on our data team is annoying, but I already drop CSVs into ChatGPT/Claude and Google Sheets with free A/B calculators when I want answers without writing SQL. Paying $49/month for a standalone CSV tool doesn't beat that existing setup enough to justify another subscription.",
+  "objection": "If I still have to manually export and drop a CSV myself, I don't see enough edge over the Claude plus Google Sheets workflow I already use every week.",
+  "would_change_my_mind": "Live read-only integrations with Mixpanel, Stripe, or Postgres so I don't have to export CSVs at all, or clear proof that its PLG benchmarks and leak detection beat what I get from AI + Sheets.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

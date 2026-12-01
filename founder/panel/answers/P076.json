@@ -1,0 +1,13 @@
+{
+  "id": "P076",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already drop product CSVs into ChatGPT or Claude alongside Google Sheets and free A/B calculators to write my Jira and Notion briefs. I'd probably try the free first CSV once for a sprint audit, then never open it again.",
+  "objection": "A $49/month subscription makes no sense for a static CSV tool I'd only touch once a quarter when my existing spreadsheet and AI workflow already gets the job done.",
+  "would_change_my_mind": "Either a pay-per-audit option around $15-$20 instead of a monthly subscription, or direct Postgres/Mixpanel syncing that replaces manual CSV exports every sprint.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

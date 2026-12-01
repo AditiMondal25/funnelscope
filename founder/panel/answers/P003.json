@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I'd run this once for a sprint audit—if InfoSec even let me—and then never open it again, so I'm not paying $49/month for shelfware. The Notion/Jira brief export fits my workflow, but I'd test the free first CSV at most and bounce.",
+  "objection": "Even with the browser-local WASM claim, I'm in a compliance-bound environment and can't drop real customer CSVs into an unvetted Vercel web app, plus a monthly subscription doesn't match a one-off audit.",
+  "would_change_my_mind": "A one-time pay-per-audit option (or verifiable offline/open-source binary for InfoSec sign-off) instead of a monthly subscription.",
+  "price_too_cheap": 9,
+  "price_cheap": 25,
+  "price_expensive": 69,
+  "price_too_expensive": 120
+}

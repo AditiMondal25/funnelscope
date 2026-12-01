@@ -1,0 +1,13 @@
+{
+  "id": "P079",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "I can already test my first CSV for free, and realistically I'd run a single sprint audit to grab a Notion/Jira brief and never open it again. Paying $49/month for something I only need once a quarter doesn't make sense, especially when I still have to be careful about dropping NDA or regulated customer CSVs into an unvetted web app.",
+  "objection": "Even with the browser-local SQLite WASM claim, putting client or FinTech/HealthTech event data into a random Vercel web app is a compliance risk, and I wouldn't keep paying a monthly subscription for a one-off funnel audit.",
+  "would_change_my_mind": "An open-source or downloadable offline tool I can verify stays local for compliance, sold as a one-time audit pass rather than a $49/month subscription.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 79
+}

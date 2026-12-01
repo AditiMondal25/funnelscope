@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Even with the browser-local SQLite WASM claim, I can't drop customer Stripe or Postgres CSVs into an unvetted Vercel web app under our compliance rules, and we already pay for PostHog or Mixpanel.",
+  "objection": "A marketing page saying data never leaves my laptop isn't enough for InfoSec or client NDAs—there's no SOC 2, open-source repo, or offline binary to verify nothing phones home, and it overlaps with tools we already have.",
+  "would_change_my_mind": "An open-source or downloadable local CLI/desktop app with zero network calls that our security team can audit, or a SOC 2 / enterprise security page.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

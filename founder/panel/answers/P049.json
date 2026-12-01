@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already drop client CSVs into Google Sheets or Claude and get funnel drop-offs and sample sizes in a few minutes, so I don't need another $49/mo tool just to do that. Even though I can expense under $100/mo easily, adding a recurring subscription for something my current stack already covers feels redundant.",
+  "objection": "Why pay $49/mo for a single-purpose CSV tool when I already pay for AI and Sheets, and automated 'PLG benchmarks' or '3 A/B tests' usually come out generic compared to what I write myself as a growth analyst?",
+  "would_change_my_mind": "If testing my messiest real client export proved it handles ugly event schemas and outputs a client-ready Notion brief faster and more accurately than Claude—without sending client data to the cloud.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "quality",
+  "reason": "The client-side privacy angle and 5-minute Notion brief export fit my Monday prep, but nothing here convinces me a browser WASM tool won't choke on my messy 200k+ row Stripe and Postgres dumps. If I have to spend 20 minutes cleaning timestamps and splitting files before uploading, I'll just stick to my local scripts.",
+  "objection": "My exported CSVs are messy and have 200k+ rows — browser-based tools usually freeze, hit memory caps, or choke on uncleaned Stripe and Postgres schemas.",
+  "would_change_my_mind": "Benchmarked proof on the landing page that it ingests 250k+ rows in under 10 seconds in-browser and auto-normalizes messy timestamps, nulls, and JSON-packed Stripe/Postgres columns without manual CSV prep.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

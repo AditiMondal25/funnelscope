@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Waiting 3-5 days for my data team is annoying, but I work under strict client NDAs and FinTech/HealthTech compliance rules, so I cannot drop customer CSVs into an unvetted vercel.app tool just because the landing page says it stays local. I also doubt a browser-based WASM tab will cleanly handle my messy 200k+ row exports without freezing.",
+  "objection": "My exported CSVs are messy and have 200k+ rows, and I have no proof it won't choke in the browser or fail a security review when handling regulated customer data.",
+  "would_change_my_mind": "An open-source or downloadable desktop version (or verifiable zero-network proof with SOC 2 docs) benchmarked on messy 250k+ row CSVs.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 69,
+  "price_too_expensive": 119
+}

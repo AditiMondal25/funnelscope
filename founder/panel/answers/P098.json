@@ -1,0 +1,13 @@
+{
+  "id": "P098",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "My clients already pay for PostHog or Mixpanel for product funnels, and when I export Stripe or Postgres CSVs on Monday I'm usually joining billing and backend data myself. I don't see enough proof here that dropping a single event CSV into a new tool will uncover conversion revenue my existing stack misses.",
+  "objection": "We already pay for PostHog or Mixpanel, and a single-CSV funnel viewer with generic PLG medians doesn't clearly beat the SQL and spreadsheet workflows I already use to prep sprint experiments.",
+  "would_change_my_mind": "Show me that it cleanly joins a Stripe billing CSV with a Postgres user-event export locally and surfaces a real revenue leak that PostHog missed on the free test CSV.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 129,
+  "price_too_expensive": 199
+}

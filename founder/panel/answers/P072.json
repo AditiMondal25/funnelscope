@@ -1,0 +1,13 @@
+{
+  "id": "P072",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I'm already locked into Amplitude/PostHog for ongoing product analytics, so I'm not adding another $49/month bill for a CSV tool I'd likely open once before Monday sprint planning and then forget about. I might try the free first CSV out of curiosity, but I wouldn't convert to Pro.",
+  "objection": "I'll use this once for a sprint audit, then never open it again—paying every month for an extra tool alongside our main analytics suite feels like unnecessary tool sprawl.",
+  "would_change_my_mind": "A one-time pay-per-audit pass instead of a monthly subscription, or native Stripe/Postgres sync that replaces my Monday CSV export routine.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

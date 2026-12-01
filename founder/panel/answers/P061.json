@@ -1,0 +1,13 @@
+{
+  "id": "P061",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I'll drop my first CSV in for free to get an answer without waiting three days on data, then walk away before ever paying $49 a month. A CSV upload tool feels like something I'd use for one sprint audit and then forget to cancel.",
+  "objection": "I hate paying a recurring monthly subscription for a point utility I'm only going to open once every few sprints, especially when the free first CSV already solves my immediate fire.",
+  "would_change_my_mind": "Offer a pay-per-audit or one-time credit pack with no recurring monthly subscription, or integrate directly with our live warehouse so it replaces tickets every week instead of being a manual CSV drop.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

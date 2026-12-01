@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Even though it claims browser-local SQLite WASM, I work under strict compliance rules and won't drop customer CSVs into an unvetted Vercel app without infosec approval, especially when I already use Google Sheets or approved AI tools.",
+  "objection": "A pitch line saying data stays on my laptop isn't enough under an NDA or FinTech/HealthTech policy—I have no proof zero network calls or telemetry happen, and $49/mo feels steep compared to tools I already have.",
+  "would_change_my_mind": "An open-source or downloadable offline desktop/CLI version that infosec can audit, or a verified zero-network-call guarantee with compliance docs.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 49
+}

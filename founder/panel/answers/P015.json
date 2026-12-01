@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "We already pay for Amplitude and PostHog, so I'm not adding another $49/month bill just to skip a 3-to-5-day data ticket. On top of that, running messy 200k+ row CSVs inside browser-local SQLite WASM sounds like a tab crash waiting to happen.",
+  "objection": "My exported CSVs are messy and easily cross 200k rows—I doubt browser-local SQLite WASM can clean and crunch them without choking, and I don't want another recurring SaaS subscription alongside our existing analytics stack.",
+  "would_change_my_mind": "Watching it ingest one of my real, messy 200k+ row exports in under a minute without locking up the browser, paired with a pay-per-report option or a ~$19/month price so it doesn't feel like redundant overhead.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 49
+}

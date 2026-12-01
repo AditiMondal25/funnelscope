@@ -1,0 +1,13 @@
+{
+  "id": "P083",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Even though exporting Notion and Jira experiment briefs fits my workflow, I'm not dropping customer event CSVs into an unverified Vercel app or trusting black-box PLG benchmarks with no cited methodology. If I take projections to engineering and leadership, I need to know both the data privacy claim and the benchmark math hold up.",
+  "objection": "How do I know your PLG benchmarks and revenue projections are trustworthy, and how can I prove to compliance that a random web app isn't exfiltrating customer CSV data?",
+  "would_change_my_mind": "Show transparent methodology and sources for the PLG benchmarks and revenue recovery math, plus verifiable proof (like open-source client code or a strict zero-network security attestation) that the CSV truly stays local.",
+  "price_too_cheap": 10,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

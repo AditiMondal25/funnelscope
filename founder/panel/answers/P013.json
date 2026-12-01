@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already run my Monday Postgres and Stripe CSVs through Claude/ChatGPT and Google Sheets with free A/B calculators, so paying $49/month for a standalone funnel tool isn't worth switching. Plus, browser-local WASM apps tend to choke when you feed them 200k+ messy rows.",
+  "objection": "My exported CSVs are messy and have 200k+ rows — I'm skeptical that a browser-local SQLite tab won't freeze or fail on dirty real-world data.",
+  "would_change_my_mind": "Seeing it cleanly ingest a messy 250k+ row Stripe/Postgres CSV in seconds without choking the browser, at closer to $19–$25/month.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 35,
+  "price_too_expensive": 49
+}

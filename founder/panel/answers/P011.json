@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Waiting 3 to 5 days on our data team is annoying, but I already export CSVs into Claude and Google Sheets with free sample-size calculators and get good-enough answers without another $49/month subscription. Adding a separate CSV-only tool doesn't beat the AI workflow I already pay for and use every day.",
+  "objection": "Why pay $49/month for a tool that still requires me to pull and drop a CSV when I can already feed that exact same CSV into ChatGPT or Claude for $20/month and ask follow-up questions?",
+  "would_change_my_mind": "If it pulled live data directly from Mixpanel or Postgres on a schedule without manual CSV exports, or sat around $15-$19/month as a dead-simple dedicated shortcut.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

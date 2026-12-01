@@ -1,0 +1,13 @@
+{
+  "id": "P071",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "At $49/month, I can already drop a product-event CSV into Claude, ChatGPT, or Google Sheets and get a quick funnel cut without adding another recurring SaaS bill. As an analyst, I'd test the free single CSV out of curiosity, but I wouldn't pull out my card for a monthly subscription just from this pitch.",
+  "objection": "Why pay $49/mo for a standalone CSV funnel tool when my existing AI subscription and Google Sheets already get me most of the way there?",
+  "would_change_my_mind": "If it were around $19-$25/mo, or if running my free client CSV proved the saved Stripe/Mixpanel presets and client-ready A/B briefs saved me at least an hour of cleanup compared to Claude.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 39,
+  "price_too_expensive": 49
+}

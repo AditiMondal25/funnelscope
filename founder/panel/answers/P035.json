@@ -1,0 +1,13 @@
+{
+  "id": "P035",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "We already pay for PostHog or Mixpanel, so I can inspect funnel drop-offs directly without pulling and uploading CSVs. While the Notion/Jira experiment brief export sounds handy, a standalone CSV tool doesn't add enough over our existing analytics stack to justify $49/month.",
+  "objection": "Exporting product-event CSVs just to re-upload them into another tool feels like extra friction when we already have PostHog or Mixpanel, and generic PLG benchmarks probably won't match our product's exact funnel.",
+  "would_change_my_mind": "If it connected directly to PostHog or Mixpanel with no CSV exports and auto-generated sized Notion/Jira experiment briefs from live funnel data.",
+  "price_too_cheap": 9,
+  "price_cheap": 25,
+  "price_expensive": 79,
+  "price_too_expensive": 149
+}

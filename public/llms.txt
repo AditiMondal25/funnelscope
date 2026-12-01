@@ -1,0 +1,16 @@
+# FunnelScope
+
+> SQL Funnel Analytics & Drop-Off Experimentation Dashboard
+
+FunnelScope demonstrates self-serve product analytics using SQL on an open 30-day e-commerce product-event dataset (10,000 unique visitors).
+
+## Key Findings
+- Visit: 100% (10,000 users)
+- Sign up: 46% (4,600 users)
+- Activate: 17% (1,700 users) — Biggest drop-off: 63% of signed-up users lost between Sign up and Activate
+- Purchase: 11% (1,100 users)
+
+## Queued A/B Experiments
+1. Guided 3-Step First-Value Checklist (Hypothesis, Primary Metric, Sample Size)
+2. Pre-Populated Sample Workspace / Template (Hypothesis, Primary Metric, Sample Size)
+3. Deferred Email Verification Until After First Activation Event (Hypothesis, Primary Metric, Sample Size)

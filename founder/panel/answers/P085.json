@@ -1,0 +1,13 @@
+{
+  "id": "P085",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I love the 5-minute local SQLite angle when I'm stuck waiting 3-5 days on a client's data team, but the pitch gives zero proof behind its PLG medians or revenue recovery math. As a fractional analyst, putting unverified numbers in front of a founder would torch my own credibility.",
+  "objection": "There is no explanation of where the PLG benchmarks come from—what company stages, ACVs, or motions they represent—or how the projected monthly revenue recovery is calculated, so it reads like black-box marketing numbers I couldn't defend in a client review.",
+  "would_change_my_mind": "Show the exact methodology, cohort size, and stage/ACV filters behind the PLG benchmarks plus fully transparent, editable formulas for the revenue recovery projections.",
+  "price_too_cheap": 15,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 129
+}

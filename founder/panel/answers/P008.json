@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I would test the free first CSV out of curiosity, but I am not keeping a $49/month recurring subscription for something I can already do by dropping a CSV into Claude, ChatGPT, or Google Sheets.",
+  "objection": "Why pay $49/month on a recurring basis for a one-off CSV analysis tool when I already pay for AI assistants and use Google Sheets?",
+  "would_change_my_mind": "Pay-per-use pricing (like $15-$20 per audit) instead of a monthly subscription, or live connectors to Mixpanel and Postgres that automate weekly funnel monitoring.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

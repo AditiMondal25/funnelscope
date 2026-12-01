@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I might test the free first CSV out of curiosity, but I'm not paying $49 every month for a static CSV utility when I can already drop exports into Claude or Google Sheets. Funnel audits are periodic for me, so a recurring subscription feels unnecessary.",
+  "objection": "Why pay $49/month on repeat for a one-off CSV tool when my existing AI and spreadsheet stack gets me 80% of the way there and I can paste the Jira brief myself?",
+  "would_change_my_mind": "A pay-per-export or one-time pass (under $20) instead of a monthly subscription, or live automatic syncing with Mixpanel and Stripe so it replaces weekly manual reporting.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 45
+}

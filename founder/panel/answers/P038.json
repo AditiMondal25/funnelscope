@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already drop client CSVs into Claude or ChatGPT and pair that with Google Sheets and free A/B sample-size calculators I already know how to use. Paying $49 a month for another single-purpose tool doesn't beat my current workflow.",
+  "objection": "Getting the clean product-event CSV in the first place is usually why I'm waiting 3 to 5 days on a client's data team, so a CSV-drop tool doesn't fix my real bottleneck—and I'm skeptical that generic PLG benchmarks or auto-generated A/B briefs apply cleanly across different client funnels.",
+  "would_change_my_mind": "Direct read-only connectors to Mixpanel, GA4, or Postgres so I don't need the data team to pull CSVs, at closer to $19/month or a pay-per-audit rate.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 29,
+  "price_too_expensive": 49
+}

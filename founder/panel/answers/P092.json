@@ -1,0 +1,13 @@
+{
+  "id": "P092",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already drop CSVs into ChatGPT or Claude alongside Google Sheets and free A/B calculators, which gets me to a Notion experiment brief without another $49/month subscription. I also doubt a browser-local tool will handle my real product exports reliably enough to replace that habit.",
+  "objection": "My exported CSVs are messy and have 200k+ rows — will it choke in the browser or break on dirty timestamps and missing IDs before I even see a funnel?",
+  "would_change_my_mind": "Watching it ingest a messy 200k+ row Mixpanel or Postgres CSV in the browser in under a minute without freezing and output a cleaner Notion/Jira brief than I get from Claude.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 99
+}

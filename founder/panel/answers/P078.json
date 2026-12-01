@@ -1,0 +1,13 @@
+{
+  "id": "P078",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I'd happily try the free first CSV since I don't want to write raw SQL just to check a funnel, and $49/mo is well under my $100/mo corporate card limit. Even so, a CSV funnel check feels like an occasional one-off utility, so I'd get my answer from the free test and cancel before paying a recurring monthly fee.",
+  "objection": "I'm skeptical of paying a recurring monthly subscription for a manual CSV tool that I'll probably use once to spot a drop-off and then forget about on my corporate card.",
+  "would_change_my_mind": "A one-time pass or pay-per-report option instead of a recurring monthly subscription.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 99
+}

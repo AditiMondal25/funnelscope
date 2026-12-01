@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already drop product CSVs into ChatGPT/Claude and Google Sheets with free A/B calculators, so I don't need a $49/month subscription unless the benchmarks are credible. Nothing in the pitch explains where your PLG medians or revenue recovery projections come from, and I won't put black-box numbers in a sprint brief.",
+  "objection": "How do I know your PLG benchmarks and revenue projections are trustworthy rather than generic rules of thumb?",
+  "would_change_my_mind": "Publish the sample sizes, vertical/stage breakdowns, and data sources behind the PLG benchmarks along with the exact formula for revenue recovery.",
+  "price_too_cheap": 9,
+  "price_cheap": 29,
+  "price_expensive": 79,
+  "price_too_expensive": 119
+}

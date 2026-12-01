@@ -1,0 +1,13 @@
+{
+  "id": "P057",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "quality",
+  "reason": "The price is trivial for me, and I would love to skip data-team tickets before Monday sprint planning, but I am not paying for a browser-local WASM tool when my real Stripe and Postgres exports are messy 200k+ row files. Without proof it handles dirty schemas at that size without freezing my tab, I expect it to cost me more time than it saves.",
+  "objection": "The pitch promises 'any product-event CSV' in browser-local SQLite WASM in under 5 minutes, but gives zero benchmarks for 200k+ row files or messy column cleanup—it feels like it will choke the moment I drop a real Postgres dump in.",
+  "would_change_my_mind": "Benchmarks or a live demo showing a messy 200k+ row Postgres or Stripe CSV loading, auto-cleaning, and exporting a sized A/B brief in under 5 minutes without crashing the browser.",
+  "price_too_cheap": 15,
+  "price_cheap": 39,
+  "price_expensive": 99,
+  "price_too_expensive": 199
+}

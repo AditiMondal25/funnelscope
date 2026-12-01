@@ -1,0 +1,33 @@
+{
+  "business": "FunnelScope (browser-local SQLite WASM funnel audit and A/B experimentation workbench)",
+  "target": "Growth PMs, SaaS founders, and fractional growth consultants (26-44) at Seed to Series C startups or agencies",
+  "where": "Online (North America & Europe remote SaaS / tech hubs)",
+  "age": [26, 44],
+  "segments": [
+    {"name": "Startup Founder / Head of Growth", "share": 0.35, "income": [110000, 190000]},
+    {"name": "Growth Product Manager", "share": 0.40, "income": [125000, 210000]},
+    {"name": "Fractional Growth Consultant / Analyst", "share": 0.25, "income": [95000, 175000]}
+  ],
+  "behaviours": [
+    {"name": "Speed-first operator", "share": 0.25, "how": "Hates waiting on data-team tickets; buys tools that give an answer in 5 minutes."},
+    {"name": "Privacy-conscious / compliance-bound", "share": 0.18, "how": "Works in FinTech/HealthTech or client NDAs and avoids uploading customer CSVs to new cloud SaaS."},
+    {"name": "Spreadsheet + AI substitute user", "share": 0.20, "how": "Already drops CSVs into ChatGPT/Claude or Google Sheets + free A/B calculators."},
+    {"name": "Incumbent-locked", "share": 0.15, "how": "Already uses PostHog, Amplitude, or Mixpanel and resists adding another monthly bill."},
+    {"name": "ROI-driven buyer", "share": 0.12, "how": "Happily expenses $49-$150/mo if it clearly helps recover lost conversion revenue."},
+    {"name": "One-off tool skeptic", "share": 0.10, "how": "Will try a free utility once, then cancels before paying a recurring monthly fee."}
+  ],
+  "objections": [
+    "Why pay $49/mo when I can drop a CSV into Claude/ChatGPT or Google Sheets?",
+    "I'll use this once for a sprint audit, then never open it again",
+    "We already pay for PostHog or Mixpanel",
+    "My exported CSVs are messy and have 200k+ rows — will it choke in the browser?",
+    "I don't want to write raw SQL just to check a funnel",
+    "How do I know your PLG benchmarks and revenue projections are trustworthy?"
+  ],
+  "habits": [
+    "you export Stripe or Postgres CSVs before Monday sprint planning",
+    "you wait 3-5 days whenever you ask your data team for a new funnel cut",
+    "you expense SaaS tools under $100/mo on a corporate card without procurement",
+    "you paste experiment briefs into Notion or Jira for engineering"
+  ]
+}

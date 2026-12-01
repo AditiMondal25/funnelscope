@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "The 5-minute Postgres and Stripe CSV turnaround hits my exact Monday sprint-planning headache, and I'd definitely try the free first CSV. But I can't justify a $49/month recurring subscription for something I expect to use for one quick funnel audit and then forget to open again.",
+  "objection": "I'll use this once for a sprint audit, get my three experiment briefs, and then never open it again while $49 a month keeps hitting my card.",
+  "would_change_my_mind": "Offer a pay-per-audit pass or a $19/month tier—or show a dead-simple Monday diff view that compares this week's CSV against last week's so it actually becomes part of my weekly sprint-prep routine.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 99
+}
