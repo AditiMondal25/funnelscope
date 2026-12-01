@@ -53,6 +53,10 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
+[![FunnelScope Interactive Walkthrough](./funnelscope-preview.gif)](https://funnelscope-flame.vercel.app)
+
+> **Live App:** [funnelscope-flame.vercel.app](https://funnelscope-flame.vercel.app) &middot; **Full 1080p Video:** [funnelscope-promo.mp4](./funnelscope-promo.mp4)
+
 **FunnelScope** ([funnelscope-flame.vercel.app](https://funnelscope-flame.vercel.app)) demonstrates self-serve product analytics: querying raw product events in SQL, locating the steepest funnel drop-off, and turning the finding into statistically-powered A/B test proposals—all inside the browser with zero SDK setup.
 
 ### Key Findings (30-Day Open E-Commerce Event Dataset, n = 10,000 Visitors)
