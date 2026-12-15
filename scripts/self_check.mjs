@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import initSqlJs from "sql.js";
+import { computeSampleSizePerArm } from "../src/lib/stats.ts";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
@@ -74,4 +75,9 @@ const totalActivatedFromBuckets = velocityRes[0].values.reduce(
 assert.equal(totalActivatedFromBuckets, 1700, "Velocity buckets must sum to 1,700 activated users");
 
 db.close();
-console.log("self_check.mjs passed: CSV rows, SQLite funnel CTE (63.0% drop-off), and velocity buckets verified.");
+
+assert.equal(computeSampleSizePerArm(37, 20), 691);
+assert.equal(computeSampleSizePerArm(37, 15), 1220);
+assert.equal(computeSampleSizePerArm(37, 12), 1898);
+
+console.log("self_check.mjs passed: CSV rows, SQLite funnel CTE (63.0% drop-off), velocity buckets, and sample sizes verified.");

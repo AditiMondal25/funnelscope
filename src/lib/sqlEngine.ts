@@ -342,7 +342,7 @@ export async function ensureDefaultDbLoaded(): Promise<void> {
     throw new Error("Failed to fetch /events.csv for in-browser SQLite.");
   }
   const text = await resp.text();
-  await loadCsvIntoDb(text, "Open E-Commerce Product Events (30-Day Window)");
+  await loadCsvIntoDb(text, "Synthetic Demo Product Events (30-Day Window)");
 }
 
 export async function executeSqlQuery(query: string): Promise<SqlQueryOutput> {

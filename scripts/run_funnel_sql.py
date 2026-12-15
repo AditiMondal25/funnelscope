@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generates an open, reproducible e-commerce / PLG product-event SQLite database
+Generates a synthetic, seeded, reproducible e-commerce / PLG product-event SQLite database
 (data/funnelscope.db) and runs real SQL queries to compute the 30-day signup funnel,
 step-to-step conversion, biggest drop-off, and segment breakdowns.
 """
@@ -165,7 +165,7 @@ def run_queries(conn: sqlite3.Connection) -> dict:
 
     return {
         "meta": {
-            "dataset": "Open E-Commerce Product Events (30-Day Window)",
+            "dataset": "Synthetic Demo Product Events (30-Day Window)",
             "total_events": total_events,
             "total_visitors": funnel_rows[0]["users"],
             "window_days": 30,

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "dataset": "Open E-Commerce Product Events (30-Day Window)",
+    "dataset": "Synthetic Demo Product Events (30-Day Window)",
     "total_events": 17400,
     "total_visitors": 10000,
     "window_days": 30
